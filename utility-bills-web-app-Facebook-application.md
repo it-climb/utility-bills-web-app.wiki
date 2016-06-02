@@ -9,4 +9,4 @@ App secret: b9c76b95fefb25983b0d45d9ba3d8364
 
 Namespace: utilitybillswebapp
 
-Until utility-bills-web-app has no hosting in web, the Site URL is http://localhost:8080/
+Site URL: http://localhost:8080/
