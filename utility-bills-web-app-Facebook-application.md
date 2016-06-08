@@ -9,4 +9,4 @@ App secret: b9c76b95fefb25983b0d45d9ba3d8364
 
 Namespace: utilitybillswebapp
 
-Site URL: http://localhost:8080/
+Canvas Page: https://apps.facebook.com/utilitybillswebapp
